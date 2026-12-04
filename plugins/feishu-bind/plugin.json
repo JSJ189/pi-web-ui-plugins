@@ -1,0 +1,12 @@
+{
+  "id": "feishu-bind",
+  "name": "飞书群绑定",
+  "nameEn": "Feishu Group Bind",
+  "source": "kismet2399/pi-feishu-bridge/web-plugin",
+  "author": "kismet2399",
+  "description": "把当前对话会话绑定到指定飞书群：该群所有 @机器人 消息续到这条会话的上下文，解绑后回落到该群原会话。绑定表与飞书桥共享，按文件变更热生效、不重启。",
+  "descriptionEn": "Bind the current conversation to a Feishu group chat so every @bot message in that group continues this conversation's context; unbinding falls back to the group's original session. Shares a hot-reloaded bind table with the Feishu bridge.",
+  "icon": "🔗",
+  "homepage": "https://github.com/kismet2399/pi-feishu-bridge/tree/master/web-plugin",
+  "tags": ["feishu", "lark", "binding", "session"]
+}
